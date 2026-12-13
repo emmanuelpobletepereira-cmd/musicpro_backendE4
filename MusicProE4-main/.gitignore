@@ -1,0 +1,33 @@
+# Entornos virtuales
+.venv/
+.venv*/
+venv/
+env/
+
+# Python y Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+staticfiles/
+media/
+
+# Bases de datos locales
+db.sqlite3
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+.mysql-local/
+.wamp-local/
+
+# Carpetas temporales o respaldos
+tmp/
+backups/
+
+# Variables de entorno y editores
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
